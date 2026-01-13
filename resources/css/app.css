@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+@plugin "daisyui" {
+    themes: light --default;
+}
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type='number'] {
+    -moz-appearance: textfield;
+}
+
+body {
+    font-family: 'Sora', sans-serif;
+}
+
+:root {
+    --ms-font-size: 14px;
+    --ms-caret-color: #151515;
+    --ms-option-font-size: 14px;
+}
